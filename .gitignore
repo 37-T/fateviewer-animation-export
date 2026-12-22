@@ -1,0 +1,13 @@
+# Never commit game assets or bulk exports.
+*.bundle
+*.gif
+*.png
+*.zip
+*.part
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+scripts/_*.json
+scripts/_*.log
+*.tmp
